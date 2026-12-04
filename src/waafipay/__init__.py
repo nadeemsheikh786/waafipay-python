@@ -1,4 +1,4 @@
-"""Python SDK for the WaafiPay payment API. Author: Nadeem Sheikh."""
+"""Python SDK for the WaafiPay payment API."""
 
 from .client import LIVE_URL, SANDBOX_URL, Client, Config, HppResponseFormat
 from .errors import ApiError, SignatureError, TransportError, WaafiPayError

@@ -4,7 +4,7 @@ Typed, dependency-free Python SDK for the [WaafiPay](https://docs.waafipay.com/)
 mobile wallet purchases (EVC Plus, ZAAD, SAHAL), pre-authorization, the Hosted Payment Page,
 refunds and signed webhooks.
 
-Author: **Nadeem Sheikh**. License: MIT.
+License: MIT.
 
 - Python 3.10+, standard library only (bring your own `requests` or `httpx` through the `Transport` protocol).
 - Money is `str`, `int` or `Decimal`. Floats are rejected, and so are amounts with more than 2 decimals,
